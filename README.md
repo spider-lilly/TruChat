@@ -2,9 +2,9 @@
 
 > Verify before you trust.
 
-TruChat is an AI-powered web application that helps users detect misinformation by verifying news articles, claims, and online content using advanced Natural Language Processing (NLP), Large Language Models (LLMs), and trusted news sources.
+TruChat is an AI-powered web application that helps users detect misinformation by verifying news articles, claims, & online content using advanced Natural Language Processing (NLP), Large Language Models (LLMs), & trusted news sources.
 
-Our goal is to promote digital literacy by providing users with quick, reliable, and easy-to-understand fact-checking results.
+Our goal is to promote digital literacy by providing users with quick, reliable, & easy-to-understand fact-checking results.
 
 ---
 
@@ -25,7 +25,7 @@ Our goal is to promote digital literacy by providing users with quick, reliable,
 
 ## 🧠 Problem Statement
 
-The rapid spread of fake news and misinformation across social media has made it difficult for users to distinguish between factual and misleading information.
+The rapid spread of fake news and misinformation across social media has made it difficult for users to distinguish between factual & misleading information.
 
 TruChat aims to solve this problem by providing an accessible AI-driven platform that analyzes user-submitted content and presents trustworthy verification results with supporting explanations.
 
