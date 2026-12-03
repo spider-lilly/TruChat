@@ -27,7 +27,7 @@ Our goal is to promote digital literacy by providing users with quick, reliable,
 
 The rapid spread of fake news and misinformation across social media has made it difficult for users to distinguish between factual & misleading information.
 
-TruChat aims to solve this problem by providing an accessible AI-driven platform that analyzes user-submitted content and presents trustworthy verification results with supporting explanations.
+TruChat aims to solve this problem by providing an accessible AI-driven platform that analyzes user-submitted content & presents trustworthy verification results with supporting explanations.
 
 ---
 
